@@ -1,0 +1,19 @@
+# Local credentials and environment-specific settings
+.env
+**/.env
+**/.user.yml
+
+# Airflow runtime artifacts
+**/logs/
+**/__pycache__/
+*.py[cod]
+
+# DBT generated artifacts
+**/target/
+**/dbt_packages/
+
+# Local editor / OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
